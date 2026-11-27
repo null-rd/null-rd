@@ -1,16 +1,19 @@
-## Hi there 👋
+👾 null_rd | NullSec Labs
 
-<!--
-**null-rd/null-rd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔒 Pesquisador de Segurança da Informação | Ethical Hacker (White Hat)
 
-Here are some ideas to get you started:
+Conhecido como null_rd. Atuo na área de cibersegurança com foco em Pentest Web, análise de vulnerabilidades e testes de intrusão éticos. Minha missão é entender como os sistemas funcionam por baixo dos panos para ajudar a construir um ambiente digital mais seguro.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Stack de Estudos e Ferramentas:
+
+· Ambiente: Linux (Termux), Android
+· Ferramentas: SQLMap, Burp Suite, Nmap, cURL, Tor/Torsocks
+· Foco: OWASP Top 10, Redes, Segurança em Aplicações Web.
+
+📜 Código de Ética:
+"Testar apenas com autorização. Reportar vulnerabilidades de forma responsável. Nunca explorar falhas para ganho pessoal."
+
+📫 Conecte-se comigo:
+
+· LinkedIn: https://www.linkedin.com/in/null-rd
+· E-mail: null.rd.sec@gmail.com

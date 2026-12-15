@@ -8,7 +8,7 @@
 
 <img src="banner.gif" alt="null_rd — Terminal do Caçador" width="100%" />
 
-# `null_rd@nullsec:~$`
+# null_rd@nullsec:~$
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2400&pause=800&color=FF2E2E&center=true&vCenter=true&width=900&height=42&lines=%24+whoami+%E2%86%92+pesquisador+de+seguran%C3%A7a;%24+./hunt+--target%3Dfalhas+--mode%3Detico;%24+echo+%22sem+virar+vil%C3%A3o%22;%24+exit+0+%E2%80%94+miss%C3%A3o+cumprida" />

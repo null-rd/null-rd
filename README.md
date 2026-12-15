@@ -6,13 +6,17 @@
 
 <div align="center">
 
-<img src="banner.png" alt="null_rd — NullSec Labs" width="100%" />
+<img src="banner.gif" alt="null_rd — NullSec Labs" width="100%" />
 
 # null_rd <font color="#FF2E2E">|</font> NullSec Labs
 
 **Pesquisador de Segurança da Informação · Pentest Web · Ethical Hacking (White Hat)**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Pesquisador+de+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Pentest+Web+%7C+Ethical+Hacking+(White+Hat);Entender+o+sistema.+Proteger+o+sistema.;Testar+com+autoriza%C3%A7%C3%A3o.+Reportar+com+responsabilidade." alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=720&height=32&lines=Pesquisador+de+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Pentest+Web+e+Ethical+Hacking;Entender+o+sistema.+Proteger+o+sistema.;Testar+com+autoriza%C3%A7%C3%A3o.+Reportar+com+responsabilidade." />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=0D1117&center=true&vCenter=true&width=720&height=32&lines=Pesquisador+de+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Pentest+Web+e+Ethical+Hacking;Entender+o+sistema.+Proteger+o+sistema.;Testar+com+autoriza%C3%A7%C3%A3o.+Reportar+com+responsabilidade." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=FF2E2E&center=true&vCenter=true&width=720&height=32&lines=Pesquisador+de+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Pentest+Web+e+Ethical+Hacking;Entender+o+sistema.+Proteger+o+sistema.;Testar+com+autoriza%C3%A7%C3%A3o.+Reportar+com+responsabilidade." alt="Typing SVG" />
+</picture>
 
 <img src="https://komarev.com/ghpvc/?username=null-rd&label=PROFILE+VIEWS&color=000000&style=for-the-badge" alt="Profile views" />
 
@@ -71,12 +75,15 @@ Conhecido como **null_rd**. Atuo na área de cibersegurança com foco em **Pente
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=null-rd&show_icons=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FF2E2E&border_color=30363D&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=null-rd&layout=compact&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&border_color=30363D&langs_count=6" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=null-rd&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FF2E2E&border_color=30363D&count_private=true" alt="GitHub Stats" />
 
 <img src="https://streak-stats.demolab.com?user=null-rd&theme=dark&background=0D1117&border=30363D&ring=FF2E2E&fire=FF2E2E&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
 
-<img src="https://ghchart.rshah.org/FF2E2E/null-rd" alt="Gráfico de contribuições" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/null-rd/null-rd/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/null-rd/null-rd/output/github-contribution-grid-snake.svg" />
+  <img alt="Cobrinha das contribuições" src="https://raw.githubusercontent.com/null-rd/null-rd/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 </div>
 
@@ -139,3 +146,5 @@ Todo teste aqui é feito em ambiente próprio ou com permissão explícita. Segu
 **NullSec Labs** — *a falha que eu encontro hoje é o vazamento que não acontece amanhã.*
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:FF2E2E&height=110&section=footer" alt="" width="100%" />

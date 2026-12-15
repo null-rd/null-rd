@@ -1,14 +1,16 @@
 <!--
   null_rd | NullSec Labs — Profile README
   Repositório: null-rd/null-rd
-  Banner: assets/banner.png (suba a imagem junto com este arquivo)
+  Banner: banner.png na raiz do repositório (suba a imagem junto com este arquivo)
 -->
 
 <div align="center">
 
-<img src="assets/banner.png" alt="null_rd — NullSec Labs" width="100%" />
+<img src="banner.png" alt="null_rd — NullSec Labs" width="100%" />
 
 # null_rd <font color="#FF2E2E">|</font> NullSec Labs
+
+**Pesquisador de Segurança da Informação · Pentest Web · Ethical Hacking (White Hat)**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Pesquisador+de+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Pentest+Web+%7C+Ethical+Hacking+(White+Hat);Entender+o+sistema.+Proteger+o+sistema.;Testar+com+autoriza%C3%A7%C3%A3o.+Reportar+com+responsabilidade." alt="Typing SVG" />
 
@@ -74,7 +76,7 @@ Conhecido como **null_rd**. Atuo na área de cibersegurança com foco em **Pente
 
 <img src="https://streak-stats.demolab.com?user=null-rd&theme=dark&background=0D1117&border=30363D&ring=FF2E2E&fire=FF2E2E&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=null-rd&bg_color=0D1117&color=FFFFFF&line=FF2E2E&point=FF2E2E&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+<img src="https://ghchart.rshah.org/FF2E2E/null-rd" alt="Gráfico de contribuições" width="100%" />
 
 </div>
 

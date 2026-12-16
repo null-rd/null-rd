@@ -36,23 +36,19 @@
 
 <img src="strip-whoami.png" alt="$ whoami" width="100%" />
 
+<img align="right" src="raposa.png" alt="Raposa do Vazio — NullSec Labs" width="190" />
+
 ```bash
-user ....... null_rd
-role ....... pentester (white hat)
-base ....... NullSec Labs
-os ......... Linux (Termux) / Android
-build ...... recon · exploração ética
-             auditoria web
-status ..... online — caçando
+user ... null_rd
+role ... pentester (white hat)
+base ... NullSec Labs
+os ..... Linux (Termux) / Android
+build .. recon · exploração ética
+         auditoria web
+status . online — caçando
 ```
 
-<div align="center">
-
-<img src="raposa.png" alt="Raposa do Vazio — NullSec Labs" width="260" />
-
 <sub><i>o vazio que observa</i></sub>
-
-</div>
 
 **null_rd** é o pseudônimo operacional por trás da **NullSec Labs**: pesquisador de Segurança da Informação e pentester white hat especializado em **segurança ofensiva em aplicações web**.
 

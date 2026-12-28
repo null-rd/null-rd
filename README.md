@@ -70,34 +70,24 @@ Minha atuação combina reconhecimento, exploração ética e auditoria técnica
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=null-rd&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=00FF8C&border_color=30363D&count_private=true" alt="GitHub Stats" />
+| | |
+|:---|:---|
+| **Especialidade** | Pentest Web · OWASP Top 10 |
+| **Ferramenta própria** | [null_scan v35.0](https://github.com/null-rd/null_scan) — auditoria web no Termux |
+| **Certificação** | CS50 Introduction to Cybersecurity — Harvard |
+| **Site** | [null-rd.github.io](https://null-rd.github.io) |
+| **Instagram** | [@null_rdsec](https://www.instagram.com/null_rdsec/) |
 
-<img src="https://streak-stats.demolab.com?user=null-rd&theme=dark&background=0D1117&border=30363D&ring=00FF8C&fire=00FF8C&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
-
-<img src="https://ghchart.rshah.org/00FF8C/null-rd" alt="Gráfico de contribuições" width="100%" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/null-rd/null-rd/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/null-rd/null-rd/output/github-contribution-grid-snake.svg" />
-  <img alt="Cobrinha das contribuições" src="https://raw.githubusercontent.com/null-rd/null-rd/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=null-rd&layout=compact&hide_progress=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&border_color=30363D&langs_count=6" alt="Linguagens" />
+**Linguagens:** Shell · HTML · Python
 
 </div>
 
 <img src="strip-missoes.png" alt="$ missoes --ativas" width="100%" />
 
-<div align="center">
-
-<a href="https://github.com/null-rd/null_scan">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=null-rd&repo=null_scan&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=00FF8C&border_color=30363D" alt="null_scan" />
-</a>
-<a href="https://github.com/null-rd/Termux-Pentest-Lab">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=null-rd&repo=Termux-Pentest-Lab&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=00FF8C&border_color=30363D" alt="Termux-Pentest-Lab" />
-</a>
-
-</div>
+| Projeto | Descrição |
+|:---|:---|
+| [null_scan v35.0](https://github.com/null-rd/null_scan) | Auditoria web automatizada para Termux |
+| [Termux-Pentest-Lab](https://github.com/null-rd/Termux-Pentest-Lab) | Laboratório de pentest ético direto do Android |
 
 ### `> null_scan v35.0`
 
@@ -126,4 +116,3 @@ Laboratório de pentest no Termux: ambiente, ferramentas e estudos práticos de 
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF8C&height=110&section=footer" alt="" width="100%" />

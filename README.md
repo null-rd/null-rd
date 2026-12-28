@@ -68,26 +68,11 @@ Minha atuação combina reconhecimento, exploração ética e auditoria técnica
 
 <img src="strip-stats.png" alt="$ stats --hunt" width="100%" />
 
-<div align="center">
-
-| | |
-|:---|:---|
-| **Especialidade** | Pentest Web · OWASP Top 10 |
-| **Ferramenta própria** | [null_scan v35.0](https://github.com/null-rd/null_scan) — auditoria web no Termux |
-| **Certificação** | CS50 Introduction to Cybersecurity — Harvard |
-| **Site** | [null-rd.github.io](https://null-rd.github.io) |
-| **Instagram** | [@null_rdsec](https://www.instagram.com/null_rdsec/) |
-
-**Linguagens:** Shell · HTML · Python
-
-</div>
+<div align="center"><img src="card-stats.png" width="100%" alt="NullSec Labs — especialidade, ferramenta, certificação" /></div>
 
 <img src="strip-missoes.png" alt="$ missoes --ativas" width="100%" />
 
-| Projeto | Descrição |
-|:---|:---|
-| [null_scan v35.0](https://github.com/null-rd/null_scan) | Auditoria web automatizada para Termux |
-| [Termux-Pentest-Lab](https://github.com/null-rd/Termux-Pentest-Lab) | Laboratório de pentest ético direto do Android |
+<div align="center"><img src="card-projetos.png" width="100%" alt="Projetos NullSec Labs" /></div>
 
 ### `> null_scan v35.0`
 
